@@ -1,0 +1,12 @@
+# Hugging Face datasets: ag_news / imdb / qqp / jigsaw mirrors (GitHub mirrors are used first where they exist)
+datasets>=2.19
+# MiniLM teacher for hard-negative clustering + feature distillation (falls back to TF-IDF-SVD without it)
+sentence-transformers>=2.7
+# general-English distillation corpus (v6): top-N word list; sentences come from wikitext-103 (datasets) or the Brown corpus
+wordfreq
+# real speech: SLURP audio -> Whisper transcripts
+faster-whisper>=1.0
+whisper-normalizer
+# optional baselines
+model2vec
+setfit

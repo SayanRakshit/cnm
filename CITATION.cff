@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form"
+type: software
+authors:
+  - family-names: "Rakshit"
+    given-names: "Sayan"
+repository-code: "https://github.com/SayanRakshit/cnm"
+license: MIT
+preferred-citation:
+  type: article
+  title: "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form"
+  authors:
+    - family-names: "Rakshit"
+      given-names: "Sayan"
+  year: 2026
+  journal: "arXiv preprint"
+  notes: "arXiv identifier to be added"
