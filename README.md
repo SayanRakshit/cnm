@@ -91,7 +91,7 @@ Sentiment140, Jigsaw, QQP, SLURP; split details in the paper's Appendix C). Jigs
 @article{rakshit2026cnm,
   title   = {One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form},
   author  = {Rakshit, Sayan},
-  journal = {arXiv preprint},
+  journal = {. },
   year    = {2026}
 }
 ```
