@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Reproduce every table of the paper from scratch, stage by stage, with resume.
 
-    python scripts/reproduce_all.py                 # everything (≈18 GPU-hours on a T4; see REPRODUCE.md)
+    python scripts/reproduce_all.py                 # everything (≈18 GPU-hours on a T4;)
     python scripts/reproduce_all.py --stages smoke,table1,table2
     python scripts/reproduce_all.py --fast          # 1/4 budgets everywhere: a complete dry run in ≈4 h
 
