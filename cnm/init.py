@@ -5,7 +5,7 @@ storing the (PCA-reduced) output per word.  CNM has no per-word rows — a word 
 rows it hits (unigram hashes + sub-word n-gram hashes) — so the analogous step is a sparse least-squares
 problem: find the table E that makes  A E ≈ Y,  where A[w, r] counts how often word w hits row r and
 Y[w] is the PCA of the teacher embedding of w.  It is solved once with damped LSQR (a few seconds for
-40k words x 16k rows) and used as the *initialisation* of the table; multi-task training and the
+40k words x 32k rows) and used as the *initialisation* of the table; multi-task training and the
 general-corpus distillation then refine it.  Rows no word hits keep their random initialisation.
 """
 from __future__ import annotations
