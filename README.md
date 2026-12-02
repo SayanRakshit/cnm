@@ -88,11 +88,14 @@ Sentiment140, Jigsaw, QQP, SLURP; split details in the paper's Appendix C). Jigs
 ## Citation
 
 ```bibtex
-@article{rakshit2026cnm,
-  title   = {One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form},
-  author  = {Rakshit, Sayan},
-  journal = {. },
-  year    = {2026}
+@misc{rakshit2026cnm,
+  title         = {One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form},
+  author        = {Rakshit, Sayan},
+  year          = {2026},
+  eprint        = {2612.00445},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.00445}
 }
 ```
 
