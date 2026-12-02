@@ -6,8 +6,8 @@
 <p align="center">
   <img src="CNM_teaser_git.png" width="100%" alt="CNM teaser">
 </p>
-<p align="center"><em>
-Left: today, one encoder per task (7,960 KB for eight tasks). Right: CNM, one frozen 1.1 MB encoder plus a 1 KB lens per task (1,096 KB for eight tasks); a new task is added from 20 examples per class in closed form, with zero gradient steps.
+<b>Eight classifiers, one encoder.</b> AnySimLite ships a separate model per task — 7,960 KB for eight tasks, and every new task means a new vocabulary, a new training run and another model on the device.
+CNM keeps a single frozen 1.1 MB encoder and gives each task a 1 KB <i>lens</i>: 1,096 KB for all eight (7× smaller), higher average accuracy (93.1 vs 92.1), and a brand-new task is added from just 20 examples per class in closed form — zero gradient steps, zero forgetting.
 </em></p>
 
 Code and results for *One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form*
