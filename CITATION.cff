@@ -6,6 +6,7 @@ authors:
   - family-names: "Rakshit"
     given-names: "Sayan"
 repository-code: "https://github.com/SayanRakshit/cnm"
+url: "https://arxiv.org/abs/2612.00445"
 license: MIT
 preferred-citation:
   type: article
@@ -14,5 +15,9 @@ preferred-citation:
     - family-names: "Rakshit"
       given-names: "Sayan"
   year: 2026
-  journal: "arXiv preprint"
-  notes: "arXiv identifier to be added"
+  journal: "arXiv preprint arXiv:2612.00445"
+  url: "https://arxiv.org/abs/2612.00445"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.00445"
+      description: "arXiv identifier"
