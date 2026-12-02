@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Code and results for *One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form*
-(Sayan Rakshit, 2026; arXiv link to follow).
+(Sayan Rakshit, 2026). Paper: [arXiv:2612.00445](https://arxiv.org/abs/2612.00445).
 
 **CNM** (Conditional Nuance Metrics) is one shared, vocabulary-free tiny text encoder (hashed word features +
 character CNN, 1.11 M parameters = 1,087 KB at one byte per weight) plus a **1 KB low-rank similarity metric per
