@@ -3,6 +3,13 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SayanRakshit/cnm/blob/main/CNM_Colab.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+<p align="center">
+  <img src="teaser.png" width="100%" alt="CNM teaser">
+</p>
+<p align="center"><em>
+Left: today, one encoder per task (7,960 KB for eight tasks). Right: CNM, one frozen 1.1 MB encoder plus a 1 KB lens per task (1,096 KB for eight tasks); a new task is added from 20 examples per class in closed form, with zero gradient steps.
+</em></p>
+
 Code and results for *One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form*
 (Sayan Rakshit, 2026). Paper: [arXiv:2612.00445](https://arxiv.org/abs/2612.00445).
 
