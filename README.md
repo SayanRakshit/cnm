@@ -10,7 +10,7 @@ Code and results for *One Encoder, Many Nuances: Adding On-Device Text Classific
 character CNN, 1.11 M parameters = 1,087 KB at one byte per weight) plus a **1 KB low-rank similarity metric per
 task**. A new task is added from 20 labelled examples per class **in closed form** (whitening + PCA), with no
 gradient steps. The repository also contains a reimplementation of the per-task baseline it extends,
-**AnySimLite** (Ghosh et al., Interspeech 2026, arXiv:2606.26452), TF-IDF / NB-SVM / potion baselines, and an
+**AnySimLite** (Ghosh et al., Interspeech 2026, https://arxiv.org/abs/2606.26452), TF-IDF / NB-SVM / potion baselines, and an
 evaluation on real speech (SLURP audio → Whisper → intent accuracy vs. WER).
 
 Every number in the paper is produced by one command on a free Colab T4:
