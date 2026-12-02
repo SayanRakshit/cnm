@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 <p align="center">
-  <img src="CNN_teaser_git.png" width="100%" alt="CNM teaser">
+  <img src="CNM_teaser_git.png" width="100%" alt="CNM teaser">
 </p>
 <p align="center"><em>
 Left: today, one encoder per task (7,960 KB for eight tasks). Right: CNM, one frozen 1.1 MB encoder plus a 1 KB lens per task (1,096 KB for eight tasks); a new task is added from 20 examples per class in closed form, with zero gradient steps.
